@@ -1,0 +1,48 @@
+name: Update Team page
+
+on:
+  schedule:
+    - cron: "17 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-team
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && !github.event.repository.fork
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+
+      - name: Refresh contributor credits
+        id: team
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ruby build_scripts/update_team.rb
+          changes=$(git diff --name-only -- _data/team.yml)
+          echo "changes=$changes" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the Team page pull request
+        if: steps.team.outputs.changes != ''
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          add-paths: _data/team.yml
+          branch: automation/update-team
+          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          commit-message: Refresh Team page credits
+          title: Refresh Team page credits
+          body: |
+            Updates the contributor list from the Android repository.
+            Please review any removals and check for renamed accounts before merging.
+            Edit `build_scripts/team.yml` for manual credits and name corrections.

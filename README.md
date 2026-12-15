@@ -70,6 +70,13 @@ GitHub Actions weekly.
 
 ## Updating the Team page
 
+The [Update Team page workflow](.github/workflows/update-team.yml) runs on the
+first of each month at 07:17 UTC. You can also run it from Actions on the default
+branch. When `_data/team.yml` changes, the workflow opens or updates a single
+pull request on `automation/update-team`. Review the credits before merging.
+The repository must allow GitHub Actions to create pull requests under
+**Settings → Actions → General → Workflow permissions**.
+
 With [GitHub CLI](https://cli.github.com/) signed in, run the following from
 the repository root and review the generated diff.
 
