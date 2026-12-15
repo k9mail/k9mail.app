@@ -1,0 +1,19 @@
+highlights:
+  - title: Unified inbox
+    icon: /assets/img/inbox.svg
+    description: See mail from all your accounts together, or focus on just one.
+  - title: OpenPGP encryption
+    icon: /assets/img/shield.svg
+    description: Sign and encrypt messages with OpenKeychain on Android.
+  - title: Custom notifications
+    icon: /assets/img/tune.svg
+    description: Choose a light or dark theme and set notifications for each account.
+more:
+  - IMAP push notifications
+  - Multiple sender identities
+  - Keyboard shortcuts
+  - Email signatures
+  - Save attachments
+  - Automatic Bcc to yourself
+  - PGP/MIME support
+  - Emoji support

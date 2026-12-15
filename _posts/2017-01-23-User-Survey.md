@@ -1,8 +1,11 @@
 ---
 title: "User Survey"
 date: "2017-01-23 12:00:00"
-image: "/assets/img/posts/survey.png"
-layout: post
+description: "How a Material Design concept led the K-9 Mail team to ask Android users for feedback on the app’s interface in 2017."
+thumbnail: /assets/img/posts/thumbnails/survey.webp
+image:
+  path: /assets/img/posts/survey.png
+  alt: User survey results in a speech bubble
 author: cketti
 ---
 

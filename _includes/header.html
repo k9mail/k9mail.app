@@ -1,19 +1,22 @@
-<div class="container-fluid background">
-    <div class="container">
-        <div class="row justify-content-between align-items-center py-3">
-            <div class="col-12 col-md-7 order-2 order-md-1">
-                <h2 class="text-main size-42">Advanced Email for Android</h2>
-                <p class="size-20 mb-4 text-main">K-9 Mail is an open source email client focused on making it easy to
-                    chew through large volumes of email.</p>
-                <div class="row align-items-center">
-                    <div class="col-12 col-md-6 full-width-md"><a href="/download" class="hero">Download <i
-                                class="fas fa-arrow-right pl-1"></i></a></div>
-                    <div class="col-12 col-md-6 full-width-md margin-negative"><a class="action"
-                            href="/contribute">Contribute <i class="fas fa-arrow-right pl-1"></i></a></div>
-                </div>
-            </div>
-            <div class="col-12 col-md-5 order-1 order-md-2 pl-md-0 mb-4 mb-md-0 d-none d-md-none d-lg-block"><img
-                    class="w-100" src="{{ "/assets/img/header.png" | prepend: site.url }}" alt="K-9 Mail screenshot" width="494" height="720" decoding="async" /></div>
-        </div>
+<section class="hero" aria-labelledby="headline">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      {% include banner.html %}
+      <h1 id="headline">Open source email<br> for Android<span>.</span></h1>
+      <p>K-9 Mail is a free, customizable email app that brings all your accounts together in one inbox.</p>
+      <div class="actions">
+        <a class="button" href="{{ '/download' | relative_url }}">{% include icon.html name="download" %} Download K-9 Mail</a>
+        <a class="source-link" href="{{ site.source_url }}">{% include github.html %} View on GitHub</a>
+      </div>
     </div>
-</div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="airmail" src="{{ '/assets/img/airmail.svg' | relative_url }}" width="600" height="480" alt="">
+      <div class="phone">
+        <img src="{{ '/assets/img/k9-mail/inbox.webp' | relative_url }}"
+             srcset="{{ '/assets/img/k9-mail/inbox-small.webp' | relative_url }} 720w, {{ '/assets/img/k9-mail/inbox.webp' | relative_url }} 1080w"
+             sizes="(max-width: 480px) 77vw, (max-width: 820px) 370px, (max-width: 1050px) 330px, (max-width: 1477px) 32vw, 470px"
+             width="1080" height="1920" fetchpriority="high" alt="">
+      </div>
+    </div>
+  </div>
+</section>

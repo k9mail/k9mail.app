@@ -1,8 +1,11 @@
 ---
 title: "K-9 Mail joins the Thunderbird family"
 date: "2022-06-13 15:00:00"
-image: "/assets/img/posts/k9mail_and_thunderbird.png"
-layout: post
+description: "What joining the Thunderbird project meant for K-9 Mail users, contributors and the plans for Thunderbird on Android in 2022."
+thumbnail: /assets/img/posts/thumbnails/k9mail_and_thunderbird.webp
+image:
+  path: /assets/img/posts/k9mail_and_thunderbird.png
+  alt: K-9 Mail and Thunderbird logos
 author: cketti
 excerpt: "Exciting news about the future of the app."
 ---
@@ -17,28 +20,28 @@ The roadmap for the near future includes improved account setup using Thunderbir
 
 Once a certain level of functionality is reached, **K-9 Mail will transform into Thunderbird on Android**, and will be renamed accordingly.
 
-### Changes for existing K-9 Mail users
+## Changes for existing K-9 Mail users
 
 As a user of K-9 Mail, there's nothing you have to do right now. Just continue to use the app and enjoy it getting better over time. 
 
 If you want to help shape the app, please continue to provide bug reports, feature requests, and general feedback. For discussions about the future of the app we've created the [Thunderbird Android Planning](https://thunderbird.topicbox.com/groups/android-planning) Topicbox group.
 
-### Changes for the project
+## Changes for the project
 
 Thunderbird is now the legal home of K-9 Mail. Consequently, all donations previously going to K-9 now go to the Thunderbird project. In turn Thunderbird will ensure the app is developed further. As a first step Thunderbird hired the current K-9 Mail maintainer, cketti (coincidentally, also the author of this blog post 👋). Hopefully, more will follow soon.
 
 In the coming weeks and months we'll move some things around. The source code repository will be moved to the Thunderbird organization on GitHub. The app on Google Play will be moved to a different publisher account. The forum might be combined with the one Thunderbird is using for the desktop app.
 
-### Looking forward
+## Looking forward
 
 I've been contributing to K-9 Mail for 12 years, and I'm more excited about the future of the app than I've ever been before. I hope you all are excited as well.
 
 
-### Comments?
+## Comments?
 
 If you have questions or comments, please let us know in this [forum thread](https://forum.k9mail.app/t/k-9-mail-joins-the-thunderbird-family/4813).
 
-### Links
+## Links
 
 * Thunderbird blog: [Revealed: Our Plans For Thunderbird On Android](https://blog.thunderbird.net/2022/06/revealed-thunderbird-on-android-plans-k9/)
 * Thunderbird blog: [Frequently Asked Questions: Thunderbird Mobile and K-9 Mail](https://blog.thunderbird.net/2022/06/faq-thunderbird-mobile-and-k-9-mail/)

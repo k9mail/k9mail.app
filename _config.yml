@@ -1,19 +1,43 @@
 title: K-9 Mail
-description: "K-9 Mail is an open source email client focused on making it easy to chew through large volumes of email"
+description: "K-9 Mail is a free, open source email app for Android. Manage multiple accounts, customize notifications and encrypt email with OpenPGP."
+lang: en-US
+tagline: Open source email for Android
+source_url: https://github.com/thunderbird/thunderbird-android
+news_url: https://blog.thunderbird.net/category/mobile-news/
 url: "https://k9mail.app"
-github: k9mail
-repository: k9mail/k9
+baseurl: ""
+repository: k9mail/k9mail.app
 timezone: Europe/Berlin
 
 # Build settings
 plugins:
-  - jekyll-github-metadata
-  - jekyll-paginate
-  - jekyll-compose
   - jekyll-feed
   - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
-include: 
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      image:
+        path: /assets/img/social.png
+        width: 1200
+        height: 630
+        alt: K-9 Mail for Android showing the inbox
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      image:
+        width: 512
+        height: 512
+      twitter:
+        card: summary
+
+include:
    - .well-known
 exclude:
    - .sass-cache/
@@ -21,6 +45,7 @@ exclude:
    - gemfiles/
    - Gemfile
    - Gemfile.lock
+   - README.md
    - node_modules/
    - vendor/bundle/
    - vendor/cache/

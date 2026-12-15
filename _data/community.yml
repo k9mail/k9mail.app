@@ -1,0 +1,12 @@
+- title: Support forum
+  icon: forum
+  url: https://forum.k9mail.app/
+  description: Ask a question or find answers from other K-9 Mail users.
+- title: Matrix
+  icon: matrix
+  url: https://matrix.to/#/#tb-android:mozilla.org
+  description: Chat with the community in our public Matrix room.
+- title: GitHub issue tracker
+  icon: github
+  url: https://github.com/thunderbird/thunderbird-android/issues
+  description: Check for a known issue or report a bug in the Android app.

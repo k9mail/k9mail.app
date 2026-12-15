@@ -1,87 +1,43 @@
 ---
-layout: page
+layout: default
 ---
-
-{% if page.authors %}
-  {% assign author_keys = page.authors %}
-{% else %}
-  {% assign author_keys = page.author | split: ',' %}
-{% endif %}
-
-<div class="container-fluid">
-  <div class="container pt-4">
-    <div class="row justify-content-center">
-<div class="col-md-8 col-sm-12">
-  <div class="pt-0">
-            <h2 class="text-main pt-0 mt-0 mb-1">{{ page.title }}</h2>
-            {% assign words = page.content | number_of_words %}
-            {% if words < 360 %}
-            <p class="body-10-bold gray-700">1 min read</p>
-            {% else %}
-            <p class="body-10-bold gray-700">{{ words | divided_by:150 }} min read</p>
-            {% endif %}
-            <p class="text-muted">By
-              {% for author_key in author_keys %}
-                {% assign author = site.data.authors[author_key] %}
-                {% if forloop.first %}{% elsif forloop.last %} and {% else %}, {% endif %}
-                <a class="underline" href="{{ author.web }}" target="_blank" rel="noopener">{{ author.name }}</a>
-              {% endfor %}
-              • {{ page.date | date: "%b %-d, %Y" }}
-            </p>
-  </div>
+<article class="wrap section article">
+  <a class="back" href="{{ '/blog' | relative_url }}">{% include icon.html name="back" %} Blog archive</a>
+  <header>
+    <h1>{{ page.title | escape_once }}</h1>
+    <div class="byline">
+      {% assign keys = page.authors %}
+      {% unless keys %}{% assign keys = page.author | split: ',' %}{% endunless %}
+      {% if keys.size > 0 %}
+        <span>By
+          {% for key in keys %}
+            {% assign id = key | strip %}
+            {% assign author = site.data.authors[id] %}
+            {% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}
+            {% if author.web %}<a href="{{ author.web }}">{{ author.name | escape }}</a>{% else %}{{ id | escape }}{% endif %}
+          {% endfor %}
+        </span>
+      {% endif %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% assign minutes = content | strip_html | number_of_words | divided_by: 200.0 | ceil | at_least: 1 %}
+      <span>{{ minutes }} min read</span>
     </div>
+  </header>
+  <div class="prose">
+    {{ content }}
   </div>
-  </div>
-</div>
-
-<div class="container-fluid">
-<div class="container">
- <div class="row justify-content-center">
-    <div class="col-md-8 col-sm-12 pt-5">
-        <article class="post-content">
-            {% assign post_content = content %}
-            {% assign post_content = post_content | replace: '<img src=', '<img loading="lazy" decoding="async" src=' %}
-            {{ post_content }}
-        </article>
-    </div>
- </div>
-</div>
-</div>
-  
-<div class="container-fluid">
-  <div class="container pt-5 pb-5">
-    <div class="row pb-5 justify-content-center">
-          <div class="col-md-8 col-sm-12">
-              <hr class="mb-5">
-                {% if page.previous.url %}
-                <div class="row">
-                  <div class="col-md-6 offset-md-2">
-                    <p class="caption-20 gray-700">Previous post</p>
-                  </div>
-                </div>
-                <div class="row">
-                <div class="col-md-2 col-sm-12">
-                </div>
-                 <div class="col-md-9">
-                  <a class="text-main underline size-18" href="{{ page.previous.url | replace:'.html','' }}">{{ page.previous.title }}</a>
-                </div>
-              </div>
-                {% endif %}
-                {% if page.next.url %}
-                <div class="row pt-5">
-                  <div class="col-md-6 offset-md-2">
-                    <p class="caption-20 gray-700">Next post</p>
-                  </div>
-                </div>
-                <div class="row">
-                <div class="col-md-2 col-sm-12">
-                </div>
-                <div class="col-md-9">
-                  <a class="text-main underline size-18" href="{{ page.next.url | replace:'.html','' }}">{{ page.next.title }}</a>
-                </div>
-              </div>
-                {% endif %}
-          </div>
-    </div>
-  </div>
-</div>
+  <nav class="post-nav" aria-label="Other posts">
+    {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}" rel="prev">
+        <span>{% include icon.html name="back" %} Older post</span>
+        {{ page.previous.title | escape_once }}
+      </a>
+    {% endif %}
+    {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}" rel="next">
+        <span>Newer post {% include icon.html name="arrow" %}</span>
+        {{ page.next.title | escape_once }}
+      </a>
+    {% endif %}
+  </nav>
+</article>

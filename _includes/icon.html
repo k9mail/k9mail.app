@@ -1,0 +1,15 @@
+<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  {% case include.name %}
+    {% when 'arrow' %}<path d="M4 12h16m-7-7 7 7-7 7"/>
+    {% when 'external' %}<path d="M5 19 19 5M6 5h13v13"/>
+    {% when 'back' %}<path d="M20 12H4m7-7-7 7 7 7"/>
+    {% when 'menu' %}<path d="M3 5h18M3 12h18M3 19h18"/>
+    {% when 'close' %}<path d="m5 5 14 14M5 19 19 5"/>
+    {% when 'heart' %}<path d="M12 21 3.9 13a5.8 5.8 0 0 1 8.1-8.3A5.8 5.8 0 0 1 20.1 13Z"/>
+    {% when 'download' %}<path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/>
+    {% when 'plus' %}<path d="M5 12h14M12 5v14"/>
+    {% when 'zoom-in' %}<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/>
+    {% when 'zoom-out' %}<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/>
+    {% when 'feed' %}<circle cx="5" cy="19" r="1.5" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+  {% endcase %}
+</svg>

@@ -1,8 +1,11 @@
 ---
 title: "K-9 Mail is looking for funding"
 date: "2021-02-14 08:00:00"
-image: "/assets/img/posts/campaign.png"
-layout: post
+description: "Why K-9 Mail asked users to fund development in 2021, what the donations would pay for and where the project planned to go next."
+thumbnail: /assets/img/posts/thumbnails/campaign.webp
+image:
+  path: /assets/img/posts/campaign.png
+  alt: A megaphone calling for support
 author: cketti
 excerpt: K-9 Mail is looking to raise money to fund development.
 ---
@@ -16,7 +19,7 @@ K-9 Mail is looking to raise 1,000 EUR per week (~52,000 EUR per year) to fund d
 The app has a lot of users. If everyone who is able to do so donated a small amount we should be able to reach that 
 goal in no time.
 
-### Why?
+## Why?
 
 There is a lot of work that needs doing, both on the app and the project in general. Unfortunately, there are currently
 not many people around to do it. In the last two years cketti (coincidentally also the author of this post 👋) 
@@ -29,7 +32,7 @@ platform. The latest stable K-9 Mail version (5.600) was released in 2018 and ba
 It's obvious that the project needs more developer time to be able to catch up.
 
 
-### What will the money be used for?
+## What will the money be used for?
 
 Introducing money to an open source project can be difficult. Even if people agree that the money should be spent on
 developers, the question of how it should be distributed can lead to conflicts. Since right now there's mainly one
@@ -42,7 +45,7 @@ interested in how that went, check out the blog post
 So the money will be used to enable me to continue working on K-9 Mail for about 80% of my time. In particular I intend 
 to work on making K-9 Mail's core functionality more reliable and easier to use. The initial roadmap is as follows.
 
-#### Roadmap
+### Roadmap
 
 - **IMAP IDLE** – This is the last big item blocking the release of a new stable version.
 - **Notifications** – Almost every major Android version in the past few years has changed something about how 
@@ -64,19 +67,19 @@ functionality directly into K-9 Mail.
 the future.
 
 
-### What happens if the funding goal isn't reached?
+## What happens if the funding goal isn't reached?
 
 Nothing dramatic. I'll go back to working on K-9 Mail in my spare time.
 
 
-### What if the funding goal is exceeded?
+## What if the funding goal is exceeded?
 
 In that case the money will pile up in the account and we as a community have to figure out what to do with it. If it's
 a significant amount maybe a second person can be paid to work on the project. At least in the foreseeable future 
 there's no danger of running out of work.
 
 
-### Okay, you've convinced me. How do I donate to the project?
+## Okay, you've convinced me. How do I donate to the project?
 
 We're using [Liberapay](https://liberapay.com/), a platform for recurring donations. The platform itself is free 
 software and run by a team of volunteers ❤️
@@ -87,7 +90,7 @@ use Liberapay to make one-time donations by selecting "manual renewal".
 **Note:** The original donation link was removed. Please donate here instead: [https://mzla.link/k9-give](https://mzla.link/k9-give)
 
 
-### Can I help out in any other way?
+## Can I help out in any other way?
 
 The project could always use more help. If you're a developer check out [our source code on GitHub](https://github.com/k9mail/k-9).
 If you want to help translating the app head over to [our Transifex page](https://www.transifex.com/k-9/k9mail/). To help
@@ -99,6 +102,6 @@ Of course we always appreciate when someone spreads the word about K-9 Mail. Fee
 
 Also, make sure to check out the latest [beta version of K-9 Mail](https://forum.k9mail.app/t/how-do-i-become-a-beta-tester/68). 
 
-### Comments?
+## Comments?
 
 If you have questions or comments, please let us know in this [forum thread](https://forum.k9mail.app/t/k-9-mail-is-looking-for-funding/715).

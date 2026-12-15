@@ -1,19 +1,42 @@
 name: Build Jekyll Pages
 
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      BUNDLE_FROZEN: "true"
+      JEKYLL_ENV: production
 
     steps:
-    - uses: actions/checkout@v3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-    - name: Set up Ruby
-      uses: ruby/setup-ruby@v1
-      with:
-        ruby-version: '3.3.4'
-        bundler-cache: true
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+        with:
+          bundler-cache: true
 
-    - name: Build with jekyll
-      run: bundle exec jekyll build
+      - name: Test Team page generator
+        run: bundle exec ruby build_scripts/test_update_team.rb
+
+      - name: Build with Jekyll
+        run: bundle exec jekyll build --strict_front_matter
+
+      - name: Check generated site
+        run: bundle exec ruby build_scripts/check_site.rb
+
+      - name: Check locked gems for known advisories
+        run: bundle exec bundle-audit check --update

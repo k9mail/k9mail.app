@@ -1,8 +1,14 @@
 ---
 title: "November/December 2023 Progress Report"
+# jekyll-feed emits the post URL directly in an XML attribute.
+permalink: /2023/12/28/K-9-Mail-in-November-and-December-2023.html
+redirect_from: /2023/12/28/K-9-Mail-in-November-&-December-2023.html
 date: "2023-12-28 12:00:00"
-image: "/assets/img/posts/2023-11.png"
-layout: post
+description: "The year-end K-9 Mail update covers Android permissions, editing server settings, targeting Android 13 and push issues on Android 14."
+thumbnail: /assets/img/posts/thumbnails/2023-11.webp
+image:
+  path: /assets/img/posts/2023-11.png
+  alt: K-9 Mail, November and December 2023
 author: cketti
 excerpt: "Trying to keep up with the Android platform."
 ---
@@ -23,13 +29,13 @@ I’d like to use this opportunity to thank [Jesse Vincent](https://metasocial.c
 
 Previously, the app asked the user to grant the permission to access contacts when the message list or compose screens were displayed.
 
-[![Requesting contacts permission from the message list screen](/assets/img/posts/2023-11-message-list-contacts-permission-thumbnail.png)](/assets/img/posts/2023-11-message-list-contacts-permission.png) [![Requesting contacts permission from the message compose screen](/assets/img/posts/2023-11-message-compose-contacts-permission-thumbnail.png)](/assets/img/posts/2023-11-message-compose-contacts-permission.png)
+{% include screenshot.html file="2023-11-message-list-contacts-permission" width=300 height=667 alt='Requesting contacts permission from the message list screen' %} {% include screenshot.html file="2023-11-message-compose-contacts-permission" width=300 height=667 alt='Requesting contacts permission from the message compose screen' %}
 
 The app asked for the contacts permission every time one of these screens was opened. That’s not as bad as it sounds. Android automatically ignores such a request after the user has selected the “deny” option twice. Unfortunately, dismissing the dialog e.g. by using the back button, doesn’t count as denying the permission request. So users who chose that option to get rid of the dialog were asked again and again. Clearly not a great experience.
 
 So we changed it. Now, the app no longer asks for the contacts permission in those screens. Instead, asking the user to grant permissions is now part of the onboarding flow. After adding the first account, users will see the following screen:
 
-[![New permissions screen](/assets/img/posts/2023-11-new-permissions-screen-thumbnail.png)](/assets/img/posts/2023-11-new-permissions-screen.png)
+{% include screenshot.html file="2023-11-new-permissions-screen" width=300 height=667 alt='New permissions screen' %}
 
 The keen observer will have noticed that the app is now also asking for the permission to create notifications. Since the introduction of notification categories in Android 8, users have always had the option to disable some or all notifications created by an app. But starting with Android 13, users now have to explicitly grant the permission to create notifications.
 
@@ -60,7 +66,7 @@ Hopefully, automatic account setup will just work for you. But if you have to us
 
 Editing incoming or outgoing server settings is not strictly part of setting up an account. However, the same screens used in the manual account setup flow are also used when editing server settings of an existing account (e.g. by going to *Settings → [Account] → Fetching mail → Incoming server*).
 
-[![Edit server settings screen, top part](/assets/img/posts/2023-11-incoming-server-settings-1-thumbnail.png)](/assets/img/posts/2023-11-incoming-server-settings-1.png) [![Edit server settings screen, bottom part](/assets/img/posts/2023-11-incoming-server-settings-2-thumbnail.png)](/assets/img/posts/2023-11-incoming-server-settings-2.png)
+{% include screenshot.html file="2023-11-incoming-server-settings-1" width=300 height=667 alt='Edit server settings screen, top part' %} {% include screenshot.html file="2023-11-incoming-server-settings-2" width=300 height=667 alt='Edit server settings screen, bottom part' %}
 
 The screens don’t behave exactly the same in both instances, so some changes were necessary. In November we finally got around to adapting the screens. And now the new UI is also used when editing server settings.
 

@@ -1,0 +1,12 @@
+- title: Google Play
+  icon: play
+  url: https://play.google.com/store/apps/details?id=com.fsck.k9
+  description: Install K-9 Mail or join the beta program.
+- title: F-Droid
+  icon: android
+  url: https://f-droid.org/packages/com.fsck.k9/
+  description: Get the version built from source by F-Droid.
+- title: GitHub releases
+  icon: github
+  url: https://github.com/thunderbird/thunderbird-android/releases
+  description: Download a K-9 Mail APK directly, including pre-releases.

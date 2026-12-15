@@ -1,8 +1,11 @@
 ---
 title: "OpenPGP Considerations, Part II: Encrypted-Only Mails"
 date: "2017-01-30 12:00:00"
-image: "/assets/img/posts/openpgp-2.png"
-layout: post
+description: "An exploration of encrypting email without signing it, from keeping signing keys off a phone to the limits of plausible deniability."
+thumbnail: /assets/img/posts/thumbnails/openpgp-2.webp
+image:
+  path: /assets/img/posts/openpgp-2.png
+  alt: A gold key and an envelope
 author: valodim
 ---
 
@@ -17,11 +20,11 @@ The idea of encrypted-only mails is to send messages that are encrypted to the r
 This provides weaker security properties than properly signed-then-encrypted mails, but it loses the requirement of having the signing key available on the sender side, which makes for a deceptively convenient and attractive workflow.
 Given more profound cryptographic thought however, it becomes clear that such messages introduce a cost to the ecosystem that greatly outweigh the benefits.
 
-### Use cases
+## Use cases
 
 There are two common arguments for encrypted-only mail:
 
-#### No signing key on mobile
+### No signing key on mobile
 
 A commonly proposed use case for encrypted-only mail are users who don't want to put their signing keys on their phone due to security concerns, but still want to send encrypted mail.
 This is a technical possibility after all, and some encryption - even without authentication - is surely better than no encryption.
@@ -52,7 +55,7 @@ In short, sending encrypted-only mails establishes receiving insecure mail as a 
 You can generate a key to use per device - keys are free, after all!
 But if you don't trust a device with any signing key, you can't send secure mails from it.
 
-#### "Plausible deniability"
+### "Plausible deniability"
 
 The second common argument comes from people who consider encrypted-only mails as "anonymous" mails in a sense, similar to not signing letters.
 
@@ -75,7 +78,7 @@ But even there, you will receive a key code that serves to authenticate yourself
 
 It is misguided to believe that not signing encrypted mails will provide any kind of deniability, and it is incorrect to assume that anonymity and authentication are incompatible properties.
 
-### So why do other implementations allow it?
+## So why do other implementations allow it?
 
 The UI in many OpenPGP implementations for secure communication via mail has a "sign" and an "encrypt" button.
 This was the case in K-9 Mail as well, until version 5.200.
@@ -84,7 +87,7 @@ But OpenPGP itself is a very general purpose cryptosystem, that can be used for 
 The simple design of two checkboxes is the straightforward way of applying the OpenPGP message format to e-mail.
 But that doesn't mean it's a good idea to do so.
 
-### Conclusion
+## Conclusion
 
 For the reasons outlined above, we dropped support for encrypted-only mails.
 We urge other mail clients to do the same.

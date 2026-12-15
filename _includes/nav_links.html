@@ -1,0 +1,7 @@
+{% assign current = page.url | remove: '.html' %}
+{% if page.layout == 'post' %}{% assign current = '/blog' %}{% endif %}
+{% for link in site.data.navbar %}
+  <a href="{{ link.url | relative_url }}"{% if current == link.url %} aria-current="page"{% endif %}>
+    {{ link.title }}{% if link.url contains '://' %} {% include icon.html name="external" %}{% endif %}
+  </a>
+{% endfor %}

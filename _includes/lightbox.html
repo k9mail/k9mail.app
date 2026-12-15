@@ -1,0 +1,15 @@
+<dialog class="lightbox" aria-label="Image viewer" aria-describedby="image-caption">
+  <div class="lightbox-controls">
+    <button type="button" data-prev aria-label="Previous image" title="Previous image (←)">{% include icon.html name="back" %}</button>
+    <span data-count></span>
+    <button type="button" data-next aria-label="Next image" title="Next image (→)">{% include icon.html name="arrow" %}</button>
+    <button type="button" data-zoom aria-label="Zoom in" title="Zoom in">
+      {% include icon.html name="zoom-in" %}
+      {% include icon.html name="zoom-out" %}
+    </button>
+    <button type="button" data-download aria-label="Download original image" title="Download original image">{% include icon.html name="download" %}</button>
+    <button type="button" data-close aria-label="Close image viewer" title="Close (Esc)" autofocus>{% include icon.html name="close" %}</button>
+  </div>
+  <div class="lightbox-stage"></div>
+  <p id="image-caption" role="status" aria-atomic="true"></p>
+</dialog>

@@ -1,8 +1,11 @@
 ---
 title: "Financial Report 2022"
 date: "2023-05-10 12:00:00"
-image: "/assets/img/posts/graph.png"
-layout: post
+description: "Read Thunderbird’s financial report for 2022 and learn how record donations supported the project behind K-9 Mail."
+thumbnail: /assets/img/posts/thumbnails/graph.webp
+image:
+  path: /assets/img/posts/graph.png
+  alt: Rising line chart for the 2022 financial report
 author: cketti
 excerpt: Thanks to our donors, Thunderbird is thriving.
 ---

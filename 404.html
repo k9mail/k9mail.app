@@ -1,15 +1,17 @@
 ---
 permalink: /404.html
-layout: page
+layout: default
+title: Page not found
+description: Return to the K-9 Mail homepage or find help in the documentation.
+robots: noindex
+sitemap: false
 ---
-
-<div class="container-fluid">
-  <div class="container text-center py-5">
-    <h1 class="text-slate">404</h1>
-
-    <img class="py-4" src="/assets/img/404.svg" width="300px" height="auto" alt="404 Error" />
-
-    <p class="text-main"><strong>Page not found :(</strong></p>
-    <p class="text-main">The requested page could not be found.</p>
+<section class="wrap section missing">
+  <div class="error-code">404</div>
+  <h1>Page not found</h1>
+  <p>That page may have moved. Try the homepage or browse the documentation.</p>
+  <div class="actions">
+    <a class="button" href="{{ '/' | relative_url }}">{% include icon.html name="back" %} Back to home</a>
+    <a class="source-link" href="{{ '/documentation/' | relative_url }}">Documentation {% include icon.html name="arrow" %}</a>
   </div>
-</div>
+</section>

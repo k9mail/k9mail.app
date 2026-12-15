@@ -1,8 +1,11 @@
 ---
 title: "OpenPGP Considerations, Part I: Signed-Only Mails"
 date: "2016-11-24 12:00:00"
-image: "/assets/img/posts/openpgp-1.png"
-layout: post
+description: "Why K-9 Mail changed how it handles signed but unencrypted OpenPGP messages, and what signatures cost senders and recipients."
+thumbnail: /assets/img/posts/thumbnails/openpgp-1.webp
+image:
+  path: /assets/img/posts/openpgp-1.png
+  alt: OpenKeychain logo over a mountain lake
 author: valodim
 ---
 

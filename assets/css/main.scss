@@ -1,7 +1,10 @@
 ---
 ---
 @charset "utf-8";
-@import 'banner';
-@import 'colors';
-@import 'bootstrap/bootstrap';
-@import 'custom';
+
+@import "base";
+@import "navigation";
+@import "home";
+@import "phone";
+@import "pages";
+@import "prose";
