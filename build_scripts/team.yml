@@ -1,0 +1,67 @@
+# Project roles and historical credits cannot be inferred from commit counts.
+groups:
+  - title: Active team members
+    members:
+      - login: "cketti"
+        role: Project lead
+      - login: "ByteHamster"
+      - login: "Valodim"
+      - login: "dschuermann"
+  - title: Project members
+    members:
+      - login: "obra"
+        role: Founder and former project lead
+      - login: "danapple"
+      - login: "zjw"
+      - login: "andrewchen"
+      - login: "artbristol"
+      - login: "baolongnt"
+      - login: "blanksoul"
+      - login: "dzan"
+      - login: "Fiouz"
+      - login: "Hiranotaka"
+      - login: "jcborchardt"
+      - login: "jberkel"
+      - login: "jca02266"
+      - login: "ligi"
+      - login: "m0vie"
+      - login: "maniac103"
+      - login: "MarcusWolschon"
+      - login: "philipwhiuk"
+      - login: "rabcyr"
+      - login: "rafl"
+      - login: "swapsmagic"
+      - login: "thialfihar"
+      - login: "wongk"
+      - login: "xperimental"
+
+# Keep existing credits that the Android repository no longer returns.
+additional:
+  - andrewgaul
+  - Uni-
+  - jkinnunen
+  - vcaulier
+  - miguelpinheiro
+  - nysatrok
+  - vtor
+  - s3b
+  - chrisbanes
+  - rpimonitrbtch
+  - svenstaro
+  - eperez
+  - levysiqueira
+  - ciskeboekelo
+  - vgezer
+
+# Map other handles to the login to credit. Use lowercase keys.
+aliases:
+  andrewgaul: gaul
+
+# Public display names, keyed by lowercase login.
+names:
+  gaul: Andrew Gaul
+  wmontwe: Wolf Montwé
+
+# Service accounts reported by GitHub as regular users.
+exclude:
+  - weblate

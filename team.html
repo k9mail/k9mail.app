@@ -8,7 +8,7 @@ description: Meet the people who have contributed code, design and ideas to K-9 
     <h2>{{ group.title }}</h2>
     <ul>
       {% for member in group.members %}
-        <li>{{ member.name | escape }}{% if member.role %}<small>{{ member.role }}</small>{% endif %}</li>
+        <li>{{ member.name | escape }}{% if member.role %}<small>{{ member.role | escape }}</small>{% endif %}</li>
       {% endfor %}
     </ul>
   </section>

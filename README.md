@@ -26,6 +26,7 @@ Set `JEKYLL_ENV` to `production` and `BUNDLE_FROZEN` to `true` to match CI.
 Run these commands after installing the bundle.
 
 ```sh
+bundle exec ruby build_scripts/test_update_team.rb
 bundle exec jekyll build --strict_front_matter
 bundle exec ruby build_scripts/check_site.rb
 bundle exec bundle-audit check --update
@@ -47,7 +48,7 @@ GitHub Actions weekly.
 
 - Use `layout: page` with a title and description for standard pages. Write
   prose in Markdown. Use `body_class: prose` for a narrower reading column.
-- Edit navigation, features, downloads, community links and team members in
+- Edit navigation, features, downloads and community links in
   `_data/`.
 - The hero shows the [official Android inbox screenshot](https://github.com/thunderbird/thunderbird-android/blob/K9MAIL_26_1/app-metadata/com.fsck.k9/en-US/images/phoneScreenshots/7.png)
   from K-9 Mail 26.1. Local WebP copies are 720 and 1080 pixels wide. The device
@@ -66,6 +67,27 @@ GitHub Actions weekly.
   [JetBrains Mono](assets/fonts/jetbrains-mono/LICENSE.txt) from
   `@fontsource-variable/jetbrains-mono` 5.3.1. The browser loads the latter
   only for code and other monospaced text.
+
+## Updating the Team page
+
+With [GitHub CLI](https://cli.github.com/) signed in, run the following from
+the repository root and review the generated diff.
+
+```sh
+bundle exec ruby build_scripts/update_team.rb
+git diff -- _data/team.yml
+```
+
+The script reads all pages of GitHub contributors for the Android repository
+in `_config.yml`. It skips bots, keeps curated roles first and sorts the other
+credits alphabetically. Commit the generated `_data/team.yml` so Jekyll can
+render the page without contacting GitHub.
+
+Edit [build_scripts/team.yml](build_scripts/team.yml) for project roles
+(`groups`), historical or non-code credits (`additional`) and service accounts
+(`exclude`). Map an old handle directly to its current login in `aliases` and
+set preferred display names in `names`. Use lowercase keys for both mappings.
+Rerun the script after editing these settings.
 
 ## Updating the privacy notice
 

@@ -29,6 +29,9 @@ jobs:
         with:
           bundler-cache: true
 
+      - name: Test Team page generator
+        run: bundle exec ruby build_scripts/test_update_team.rb
+
       - name: Build with Jekyll
         run: bundle exec jekyll build --strict_front_matter
 
