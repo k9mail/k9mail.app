@@ -1,8 +1,11 @@
 ---
 title: "October 2023 Progress Report"
 date: "2023-11-29 12:00:00"
-image: "/assets/img/posts/2023-10.png"
-layout: post
+description: "How K-9 Mail moved translations to Weblate, reorganized development on GitHub and continued work on account setup in October."
+thumbnail: /assets/img/posts/thumbnails/2023-10.webp
+image:
+  path: /assets/img/posts/2023-10.png
+  alt: K-9 Mail, October 2023
 author: cketti
 excerpt: "We moved some things around."
 ---

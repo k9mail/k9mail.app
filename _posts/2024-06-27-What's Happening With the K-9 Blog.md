@@ -1,8 +1,11 @@
 ---
 title: "What’s Happening With the K-9 Blog?"
 date: "2024-08-28 12:00:00"
-image: "/assets/img/posts/2024-08-moved-location.png"
-layout: post
+description: "The K-9 Mail blog has moved. Find new Android development updates on the Thunderbird blog and explore past posts in the K-9 Mail archive."
+thumbnail: /assets/img/posts/thumbnails/2024-08-moved-location.webp
+image:
+  path: /assets/img/posts/2024-08-moved-location.png
+  alt: The K-9 Mail blog moves to Thunderbird
 author: tb-team
 excerpt: "Find the latest news over on the Thunderbird blog."
 ---

@@ -1,8 +1,11 @@
 ---
 title: "Why APG is no longer supported"
 date: "2017-01-13 12:00:00"
-image: "/assets/img/posts/apg-removed.png"
-layout: post
+description: "Why K-9 Mail dropped APG support in 2016 and chose OpenKeychain as its OpenPGP provider for Android."
+thumbnail: /assets/img/posts/thumbnails/apg-removed.webp
+image:
+  path: /assets/img/posts/apg-removed.png
+  alt: APG support ending
 author: valodim
 draft: true
 ---

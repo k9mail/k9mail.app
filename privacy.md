@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: K-9 Mail Privacy Notice
+description: Learn what information Thunderbird collects and shares, how it handles email account data and how to contact the privacy team.
 ---
 
 # K-9 Mail Privacy Notice
@@ -28,7 +29,7 @@ We use this information to make better decisions on which features should remain
 
 ### Set-Up, Configure, and Process Your Email
 
-Thunderbird collects your email domain and other technical data to set-up and configure your email account. Other information, like your name, your email messages, and your account’s address book are stored and processed locally on your device and never sent to us. Learn more [here](https://support.mozilla.org/kb/automatic-account-configuration).
+Thunderbird collects your email domain and other technical data to set-up and configure your email account. Other information, like your name, your email messages, and your account’s address book are stored and processed locally on your device and never sent to us. Learn more about [automatic account configuration](https://support.mozilla.org/kb/automatic-account-configuration).
 
 __Email domain__: Thunderbird receives your email address domain. Your full email address is never processed or stored on our servers (unless you choose to share it when you send a crash report).
 
@@ -66,7 +67,7 @@ __Technical data__: Crash reports include data on why Thunderbird crashed and th
 
 __Email address__: If you choose, crash reports include your email address.
 
-Read the full documentation [here](https://support.mozilla.org/kb/mozilla-crash-reporter-tb).
+Read the [Thunderbird crash reporter documentation](https://support.mozilla.org/kb/mozilla-crash-reporter-tb).
 
 #### Thunderbird for Android
 
@@ -74,9 +75,9 @@ Google collects crash reports for all Android apps installed via the Play Store.
 
 ### Improve Security for Our Users Everywhere
 
-__Technical data for updates__: To ensure you have the most up-to-date version of the product, Thunderbird Desktop checks for updates by periodically connecting to Thunderbird’s servers. Your application version, language, and device operating system are used to apply the correct updates. [Learn more](https://support.mozilla.org/kb/thunderbird-makes-unrequested-connections#w_auto-update-checking).
+__Technical data for updates__: To ensure you have the most up-to-date version of the product, Thunderbird Desktop checks for updates by periodically connecting to Thunderbird’s servers. Your application version, language, and device operating system are used to apply the correct updates. [Learn about automatic update checks](https://support.mozilla.org/kb/thunderbird-makes-unrequested-connections#w_auto-update-checking).
 
-__Technical data for add-ons blocklist__: To help to protect you from any malicious add-ons, Thunderbird Desktop periodically checks for blocklisted add-ons. Your Thunderbird version and language, device operating system, and list of installed add-ons are needed to apply and update the add-ons blocklist. [Learn more](https://support.mozilla.org/kb/thunderbird-makes-unrequested-connections#w_extension-blocklist-updating).
+__Technical data for add-ons blocklist__: To help to protect you from any malicious add-ons, Thunderbird Desktop periodically checks for blocklisted add-ons. Your Thunderbird version and language, device operating system, and list of installed add-ons are needed to apply and update the add-ons blocklist. [Learn about add-on blocklist updates](https://support.mozilla.org/kb/thunderbird-makes-unrequested-connections#w_extension-blocklist-updating).
 
 ### Install and Update Add-Ons (Desktop Only)
 

@@ -13,4 +13,5 @@ wolf:
     web: https://github.com/wmontwe
 tb-team:
     name: Team Thunderbird
+    type: Organization
     web: https://thunderbird.net/

@@ -2,12 +2,15 @@
 title: K-9 Developer Meet-up
 excerpt: Developer meet-up at c-base...
 date: "2016-11-05 12:00:00"
-image: "/assets/img/posts/dev-meetup-2016.png"
+description: "K-9 Mail developers met at c-base in Berlin in November 2016. Philip Whitehouse describes the meetup and the community that hosted it."
+thumbnail: /assets/img/posts/thumbnails/dev-meetup-2016.webp
+image:
+  path: /assets/img/posts/dev-meetup-2016.png
+  alt: Handshake above the Berlin skyline
 author: philipwhiuk
-layout: post
 ---
 
-![Main hall of c-base <](/assets/img/posts/2007-07-28-berlin-130.jpg "Main hall of c-base")
+[![Main hall of c-base](/assets/img/posts/2007-07-28-berlin-130.jpg "Main hall of c-base"){: width="164" height="123"}](/assets/img/posts/2007-07-28-berlin-130.jpg){: .image-link .float-left}
 
 There was a developer meet-up [c-base](https://c-base.org/) on 4th November.
 

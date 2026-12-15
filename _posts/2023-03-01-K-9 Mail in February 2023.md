@@ -1,8 +1,11 @@
 ---
 title: "K-9 Mail in February 2023"
 date: "2023-03-02 12:00:00"
-image: "/assets/img/posts/2023-02.png"
-layout: post
+description: "Meet K-9 Mail’s new developer and see the February changes to message headers, message details and inbox density settings."
+thumbnail: /assets/img/posts/thumbnails/2023-02.webp
+image:
+  path: /assets/img/posts/2023-02.png
+  alt: K-9 Mail, February 2023
 author: cketti
 excerpt: New team member, message view redesign, message list tweaks.
 ---
@@ -19,8 +22,8 @@ As [already announced on Mastodon](https://mastodon.online/@thunderbird/10983608
 
 In July 2022 [ByteHamster](https://github.com/ByteHamster) proposed a change to the message view header. cketti's decision to take a more holistic approach sent us on a months-long journey redesigning this screen in close cooperation with the Thunderbird design team. A first version finally shipped with [K-9 Mail v6.505 (beta)](https://github.com/thunderbird/thunderbird-android/releases/tag/6.505) at the start of February. The UI has since been refined based on user feedback.
 
-[![K-9 Mail 6.509 screenshot <](/assets/img/posts/2023-02-screenshot-message-view-thumbnail.png "Message list density setting")](/assets/img/posts/2023-02-screenshot-message-view.png)
-[![K-9 Mail 6.509 screenshot](/assets/img/posts/2023-02-screenshot-message-details-thumbnail.png "Message list density setting")](/assets/img/posts/2023-02-screenshot-message-details.png)
+{% include screenshot.html file="2023-02-screenshot-message-view" width=300 height=533 alt='Message view' %}
+{% include screenshot.html file="2023-02-screenshot-message-details" width=300 height=533 alt='Message details' %}
 
 The next stable release will most likely ship with what is included in the latest beta version. But during our design sessions we've looked at many other improvements, e.g. selecting which remote images to load (or not load), attachment handling, and more. So expect smaller updates to this screen in the future.
 
@@ -30,10 +33,10 @@ We started making small changes to the message list screen. It's mostly about te
 
 We also added three different message list density settings: compact, default, relaxed.
 
-[![K-9 Mail 6.509 screenshot <](/assets/img/posts/2023-02-screenshot-message-list-density-thumbnail.png "Message list density setting")](/assets/img/posts/2023-02-screenshot-message-list-density.png)
-[![K-9 Mail 6.509 screenshot <](/assets/img/posts/2023-02-screenshot-message-list-compact-thumbnail.png "Message list density: compact")](/assets/img/posts/2023-02-screenshot-message-list-compact.png)
-[![K-9 Mail 6.509 screenshot <](/assets/img/posts/2023-02-screenshot-message-list-default-thumbnail.png "Message list density: default")](/assets/img/posts/2023-02-screenshot-message-list-default.png)
-[![K-9 Mail 6.509 screenshot](/assets/img/posts/2023-02-screenshot-message-list-relaxed-thumbnail.png "Message list density: relaxed")](/assets/img/posts/2023-02-screenshot-message-list-relaxed.png)
+{% include screenshot.html file="2023-02-screenshot-message-list-density" width=300 height=533 alt='Message list density' %}
+{% include screenshot.html file="2023-02-screenshot-message-list-compact" width=300 height=533 alt='Message list compact' %}
+{% include screenshot.html file="2023-02-screenshot-message-list-default" width=300 height=533 alt='Message list default' %}
+{% include screenshot.html file="2023-02-screenshot-message-list-relaxed" width=300 height=533 alt='Message list relaxed' %}
 
 A first version of these changes can be found in [K-9 Mail v6.509 (beta)](https://github.com/thunderbird/thunderbird-android/releases/tag/6.509). We're looking forward to getting your feedback on this.
 

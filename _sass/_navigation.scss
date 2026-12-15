@@ -1,0 +1,102 @@
+.bar, .desktop-links, .brand, .fine-print {
+  display: flex;
+  align-items: center;
+}
+.bar {
+  color: var(--ink);
+  min-height: 5.25rem;
+  justify-content: space-between;
+  gap: 2.5vw;
+  font-size: 1rem;
+  font-weight: 700;
+  a { color: inherit; }
+  a:hover, [aria-current] { color: var(--accent); }
+}
+.brand {
+  color: var(--ink);
+  white-space: nowrap;
+  gap: .34em;
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -.045em;
+  img { margin-left: -.15em; }
+}
+.desktop-links {
+  gap: clamp(1rem, 2.45vw, 2.6rem);
+  a { padding-block: .7rem; }
+  .icon { width: .86em; height: .86em; vertical-align: -.04em; }
+}
+.contribute-link {
+  padding: .58em 1.14em;
+  border: 1.5px solid #bacbd9;
+  border-radius: .8em;
+  .icon { color: var(--accent); }
+  &:hover { background: #fff3f6; border-color: #ee93a8; }
+}
+.menu-button { display: none; width: 44px; height: 44px; font-size: 1.35rem; }
+#menu {
+  position: absolute;
+  margin: 0;
+  inset: 1rem 1rem auto auto;
+  width: 18rem;
+  max-width: calc(100% - 2rem);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  padding: .6rem 1.35rem 1rem;
+  border: 0;
+  border-radius: 1.25rem;
+  color: var(--ink);
+  box-shadow: 0 20px 60px #102b4733;
+  &::backdrop { background: #102c495e; }
+  button { display: grid; place-items: center; margin-left: auto; }
+  a { display: block; padding-block: .65rem; border-top: 1px solid var(--line); }
+}
+.footer { border-top: 1px solid var(--line); font-size: .94rem; }
+.footer-links {
+  padding-block: 3.8rem;
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: 2rem;
+  h2 { font-size: 1rem; letter-spacing: 0; }
+  p { margin-block: .75rem; }
+  h2 a { color: inherit; }
+  h2 ~ a { display: block; color: inherit; margin-top: .65rem; }
+  .announcement { font-size: .86rem; }
+}
+.footer a:hover { text-decoration: underline; }
+.fine-print {
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+  gap: 1.3rem;
+  flex-wrap: wrap;
+  span { margin-right: auto; }
+  a { color: inherit; }
+}
+@media (max-width: 1050px) {
+  .bar { min-height: 4.5rem; }
+  .contribute-link { margin-left: auto; }
+  .menu-button { display: grid; place-items: center; }
+  .desktop-links { display: none; }
+  .footer-links { grid-template-columns: 1fr 1fr 1fr; }
+  .footer-links > :first-child { grid-column: 1 / -1; }
+}
+// Interpolate the condition for the Ruby Sass compiler bundled by GitHub Pages.
+@supports #{"not selector(:popover-open)"} {
+  #menu, .menu-button { display: none; }
+  .bar { flex-wrap: wrap; }
+  .desktop-links { display: flex; flex-wrap: wrap; order: 3; }
+}
+@media (max-width: 650px) {
+  .bar { gap: .5rem; min-height: 4.25rem; }
+  .brand { font-size: 1.32rem; }
+  .brand img { width: 38px; }
+  .contribute-link { font-size: .87rem; padding: .55em .8em; }
+  .bar > .menu-button { margin-right: -.4rem; }
+  .footer-links { grid-template-columns: 1fr 1fr; gap: 1.5rem; padding-block: 2.5rem; }
+  .fine-print { gap: .85rem; font-size: .83rem; }
+  .fine-print span { width: 100%; }
+}
+@media (max-width: 360px) {
+  .contribute-link .icon { display: none; }
+}

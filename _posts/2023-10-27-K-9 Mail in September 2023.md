@@ -1,14 +1,17 @@
 ---
 title: "September 2023 Progress Report"
 date: "2023-10-27 12:00:00"
-image: "/assets/img/posts/2023-09.png"
-layout: post
+description: "September’s changes include a sharper Android app icon, OAuth fixes for Yahoo and AOL, and simpler navigation after deleting email."
+thumbnail: /assets/img/posts/thumbnails/2023-09.webp
+image:
+  path: /assets/img/posts/2023-09.png
+  alt: K-9 Mail, September 2023
 author: cketti
 excerpt: "Some account setup news and an app maintenance report."
 ---
 
 Welcome back to your monthly K-9 Mail update! The [previous month](/2023/09/15/K-9-Mail-in-August-2023) ended with [Mozilla’s All-Hands event](https://blog.thunderbird.net/2023/09/thundercast-podcast-4-will-the-real-mozilla-please-stand-up/) in Montreal, Canada. While I used this opportunity for a three weeks long vacation in Canada (it was great, see picture below), Wolf went back to work on your favorite mobile email client as it transforms into Thunderbird for Android.
-![Nature shot of a beautiful place in Canada](/assets/img/posts/2023-09-DSC05182a-scaled.jpg)
+[![Nature shot of a beautiful place in Canada](/assets/img/posts/2023-09-DSC05182a-scaled.jpg){: loading="lazy" decoding="async" width="2560" height="1707" srcset="/assets/img/posts/2023-09-DSC05182a-760.webp 760w, /assets/img/posts/2023-09-DSC05182a-1440.webp 1440w" sizes="(max-width: 800px) 89vw, 720px"}](/assets/img/posts/2023-09-DSC05182a-scaled.jpg){: .image-link}
 
 
 ## Improved account setup
@@ -20,7 +23,7 @@ With the switch to the new account setup code, we were able to remove (some of) 
 Wolf also started work on using the new server settings screens when editing the incoming and outgoing server of an existing account. Once that work is complete we’ll be able to delete even more old code.
 
 Unfortunately, none of this work resulted in new screens that we could show off in this progress report. But maybe the following stats can give an idea of how busy Wolf was.
-![Graph showing Wolf's number of commits in September](/assets/img/posts/2023-09-github-stats-wolf.png)
+[![Graph showing Wolf's number of commits in September](/assets/img/posts/2023-09-github-stats-wolf.png){: loading="lazy" decoding="async" width="460" height="293"}](/assets/img/posts/2023-09-github-stats-wolf.png){: .image-link}
 
 
 ## App maintenance
@@ -33,7 +36,7 @@ Some users reported that the [splash screen](https://en.wikipedia.org/wiki/Splas
 
 We fixed this by converting the icon into the vector image format supported by Android. To be able to do that we had to remove some details from the icon. But the result is a sharp app icon on the splash screen.
 
-[![Old blurry splash screen](/assets/img/posts/2023-09-splash-screen-old-thumbnail.png)](/assets/img/posts/2023-09-splash-screen-old.png) [![New sharp splash screen](/assets/img/posts/2023-09-splash-screen-new-thumbnail.png)](/assets/img/posts/2023-09-splash-screen-new.png)
+{% include screenshot.html file="2023-09-splash-screen-old" width=300 height=600 alt='Old blurry splash screen' %} {% include screenshot.html file="2023-09-splash-screen-new" width=300 height=600 alt='New sharp splash screen' %}
 
 
 ### Fixed OAuth 2.0 for Yahoo and AOL
@@ -50,11 +53,11 @@ K-9 Mail allows the user to specify what is displayed next after a message has b
 
 However, those are not the options a user could select in app settings. There were two preferences: Return to list after delete and Show next message after delete.
 
-![Old "after delete" navigation settings](/assets/img/posts/2023-09-old-after-delete-navigation-settings.png)
+[![Old "after delete" navigation settings](/assets/img/posts/2023-09-old-after-delete-navigation-settings.png){: loading="lazy" decoding="async" width="1080" height="403"}](/assets/img/posts/2023-09-old-after-delete-navigation-settings.png){: .image-link}
 
 During one of our design meetings we quickly decided this is not a great user experience and changed it to one setting with three options.
 
-[![New "after delete" navigation setting](/assets/img/posts/2023-09-after-deleting-of-moving-a-message-setting-thumbnail.png)](/assets/img/posts/2023-09-after-deleting-of-moving-a-message-setting.png)
+{% include screenshot.html file="2023-09-after-deleting-of-moving-a-message-setting" width=300 height=600 alt='New "after delete" navigation setting' %}
 
 Since the same behavior is also used after moving a message, we also used this opportunity to change the name of the setting.
 

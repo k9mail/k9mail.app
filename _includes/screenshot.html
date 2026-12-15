@@ -1,0 +1,10 @@
+{%- assign image = '/assets/img/posts/' | append: include.file | relative_url -%}
+{%- capture screenshot -%}
+<a class="image-link screenshot" href="{{ image }}.png"><img
+  src="{{ image }}-thumbnail.png"
+  srcset="{{ image }}-thumbnail.png 1x, {{ image }}@2x.webp 2x"
+  width="{{ include.width }}" height="{{ include.height }}"
+  alt="{{ include.alt | escape }}"
+  {% if include.priority %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}></a>
+{%- endcapture -%}
+{{- screenshot | strip_newlines -}}

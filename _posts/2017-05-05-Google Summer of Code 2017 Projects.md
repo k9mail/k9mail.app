@@ -1,8 +1,11 @@
 ---
 title: "Google Summer of Code 2017 Projects"
 date: "2017-05-05 12:00:00"
-image: "/assets/img/posts/gsoc-2017.png"
-layout: post
+description: "Meet the two students working on simpler account setup and more efficient IMAP synchronization for K-9 Mail in summer 2017."
+thumbnail: /assets/img/posts/thumbnails/gsoc-2017.webp
+image:
+  path: /assets/img/posts/gsoc-2017.png
+  alt: Google Summer of Code
 author: valodim
 ---
 

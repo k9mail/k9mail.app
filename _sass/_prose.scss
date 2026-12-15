@@ -1,0 +1,36 @@
+.prose {
+  font-size: clamp(1.04rem, 1.5vw, 1.15rem);
+  line-height: 1.78;
+  color: #304c64;
+  display: flow-root;
+  h1 { font-size: clamp(2rem, 4vw, 3.35rem); }
+  h2 { font-size: clamp(1.55rem, 3vw, 2rem); }
+  h4 { font-size: 1.12rem; }
+  h2, h3, h4 { margin: 1.7em 0 .7em; }
+  > :first-child { margin-top: 0; }
+  p, ul, ol, blockquote, figure, pre, table { margin-block: 1.1em; }
+  ul, ol { padding-left: 1.4em; }
+  li + li { margin-top: .55em; }
+  a:not(.button) { text-decoration: underline; }
+  blockquote {
+    border-left: .22rem solid #85badf;
+    padding: .1rem 1.5rem;
+    background: var(--sky);
+  }
+  img { vertical-align: middle; }
+  p:has(> .screenshot) { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+  .image-link { display: inline-block; max-width: 100%; vertical-align: middle; }
+  figure { text-align: center; }
+  figure img { border: 1px solid var(--line); }
+  figcaption { font-size: .9em; color: var(--body); margin-top: .5rem; }
+  pre, .box { overflow-x: auto; padding: .9em; background: var(--sky); }
+  code, pre, .mono, .box { font-family: "JetBrains Mono", monospace; font-size: .92em; }
+  table { border-collapse: collapse; display: block; overflow-x: auto; }
+  th, td { padding: .5em .75em; border: 1px solid var(--line); }
+  hr { border: 0; border-top: 1px solid var(--line); margin-block: 2rem; }
+  .center { text-align: center; }
+  @media (min-width: 700px) {
+    .float-right { float: right; max-width: 48%; margin: 0 0 1rem 1.25rem; }
+    .float-left { float: left; max-width: 48%; margin: 0 1.25rem 1rem 0; }
+  }
+}

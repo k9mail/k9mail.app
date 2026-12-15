@@ -1,15 +1,12 @@
-<!DOCTYPE html>
-<html lang="en-US">
-{% include head.html %}
-
-<body>
-    <a class="sr-only sr-only-focusable" href="#main">Skip to content</a>
-    {% include banner.html %}
-    {% include nav.html %}
-    <main id="main">
-    {{ content }}
-    </main>
-    {% include footer.html %}
-</body>
-
-</html>
+---
+layout: default
+---
+<header class="page-heading">
+  <div class="wrap">
+    <h1>{{ page.title | escape_once }}</h1>
+    {% if page.description %}<p>{{ page.description | escape_once }}</p>{% endif %}
+  </div>
+</header>
+<div class="wrap section{% if page.body_class %} {{ page.body_class }}{% endif %}">
+  {{ content }}
+</div>

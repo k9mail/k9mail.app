@@ -1,16 +1,14 @@
-<!DOCTYPE html>
-<html lang="en-US">
-{% include head.html %}
-
-<body>
-    <a class="sr-only sr-only-focusable" href="#main">Skip to content</a>
-    {% include banner.html %}
+<!doctype html>
+<html lang="{{ site.lang }}">
+  {% if page.layout == 'post' and content contains 'class="image-link' %}
+    {% assign has_gallery = true %}
+  {% endif %}
+  {% include head.html %}
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
     {% include nav.html %}
-    {% include header.html %}
-    <main id="main">
-    {{ content }}
-    </main>
+    <main id="main">{{ content }}</main>
     {% include footer.html %}
-</body>
-
+    {% if has_gallery %}{% include lightbox.html %}{% endif %}
+  </body>
 </html>

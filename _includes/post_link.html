@@ -1,0 +1,5 @@
+<a class="post-link" href="{{ include.post.url | relative_url }}">
+  <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%b %-d, %Y" }}</time>
+  <span>{{ include.post.title | escape_once }}</span>
+  {% include icon.html name="arrow" %}
+</a>

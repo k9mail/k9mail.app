@@ -1,63 +1,16 @@
-<div class="container-fluid background">
-    <div class="container py-3">
-        <div class="navbar navbar-expand-lg justify-content-between">
-            <div class="d-lg-none">
-                <a class="navbar-toggler mr-1" href="#" role="button" aria-label="Open menu" aria-controls="headers-4-sidebar" data-id="headers-4-sidebar-toggle"><img src="{{ "/assets/img/glyphs/burger.svg" | prepend: site.url }}" alt="" aria-hidden="true" /></a>
-            </div>
-            <div>
-                <a href="/"><img class="smallermobile" src="{{ "/assets/img/k9-logo.svg" | prepend: site.url }}" width="80" height="auto" alt="K-9 Mail" /></a>
-            </div>
-            <div class="collapse navbar-collapse flex-grow-0 weight-500">
-                <div class="navbar-nav">
-                    {% for link in site.data.navbar %} 
-                    {% unless link contains 'dropdown' %}
-                    <div class="nav-item ml-3"><a class="nav-link text-main" href="{{ link.url }}">{{ link.title }}</a></div>
-                    {% endunless %} 
-                    {% if link.dropdown %}
-                    <div class="nav-item ml-3 dropdown"><a href="{{ link.url }}" class="nav-link dropdown-toggle text-main" id="navbarDropdown" role="button" data-toggle="dropdown" data-hover="dropdown">{{ link.title }}</a>
-                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            {% for name in link.dropdown %}
-                            <a class="dropdown-item" href="{{ name.url }}">{{ name.name }}</a>
-                            {% endfor %}
-                        </div>
-                    </div>
-                    {% endif %}
-                    {% endfor %}
-                </div>
-            </div>
-            <div class="col-1 d-lg-none text-right px-0"></div>
-        </div>
-        <div class="navbar-side background" id="headers-4-sidebar">
-            <div class="navbar-side-content background d-flex flex-column justify-content-between">
-                <div class="weight-700">
-                    <a class="navbar-side-close mb-4" href="#" role="button" aria-label="Close menu" data-id="headers-4-sidebar-close"><img src="{{ "/assets/img/glyphs/close.svg" | prepend: site.url }}" width="32" height="32" alt="" aria-hidden="true" /></a>
-                    <div class="navbar-nav">
-                        {% for link in site.data.navbar %}
-                        {% unless link contains 'dropdown' %}
-                        <div class="nav-item"><a class="nav-link text-main" href="{{ link.url }}">{{ link.title }}</a></div>
-                        {% endunless %}
-                        {% if link.dropdown %}
-                        <div class="nav-item dropdown"><a href="{{ link.url }}" class="nav-link dropdown-toggle text-main" id="navbarDropdown3" role="button" data-toggle="dropdown">{{ link.title }}</a>
-                            <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
-                                {% for name in link.dropdown %}
-                                <a class="dropdown-item" href="{{ name.url }}">{{ name.name }}</a>
-                                {% endfor %}
-                            </div>
-                        </div>
-                        {% endif %}
-                        {% endfor %}
-                    </div>
-                </div>
-                <div>
-                    <p>
-                        <a class="mr-2 text-main" href="https://github.com/k9mail" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-                    </p>
-                    <p class="small mb-0"><span class="d-block d-xl-inline text-main mb-1 mb-xl-0 mr-2">&copy; {{ 'now' | date: "%Y" }} K9-Mail</span></p>
-                </div>
-            </div>
-            <div class="navbar-side-content weight-700">
-                <a class="navbar-side-close mb-4" href="#" role="button" aria-label="Close menu" data-id="headers-4-sidebar-close"><img src="{{ "/assets/img/glyphs/close.svg" | prepend: site.url }}" width="32" height="32" alt="" aria-hidden="true" /></a>
-            </div>
-        </div>
-    </div>
-</div>
+<header class="masthead">
+  <div class="wrap bar">
+    {% include brand.html %}
+    <nav class="desktop-links" aria-label="Main">{% include nav_links.html %}</nav>
+    <a href="{{ '/contribute' | relative_url }}" class="contribute-link"{% if page.url == '/contribute.html' %} aria-current="page"{% endif %}>
+      {% include icon.html name="heart" %} Contribute
+    </a>
+    <button class="menu-button" popovertarget="menu" aria-label="Open menu">{% include icon.html name="menu" %}</button>
+    <nav popover id="menu" aria-label="Mobile">
+      <button class="menu-button" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu">{% include icon.html name="close" %}</button>
+      {% include nav_links.html %}
+      <a href="{{ '/team' | relative_url }}"{% if page.url == '/team.html' %} aria-current="page"{% endif %}>Team</a>
+      <a href="{{ '/community' | relative_url }}"{% if page.url == '/community.html' %} aria-current="page"{% endif %}>Community</a>
+    </nav>
+  </div>
+</header>

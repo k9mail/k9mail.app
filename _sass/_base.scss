@@ -1,0 +1,86 @@
+@font-face {
+  font-family: Manrope;
+  src: url("../fonts/manrope/manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrains-mono/jetbrains-mono.woff2") format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+:root {
+  --ink: #122f4b;
+  --body: #425d76;
+  --link: #1366aa;
+  --accent: #dc1948;
+  --line: #d8e4ee;
+  --sky: #eff7fc;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 500 1.0625rem/1.65 Manrope, system-ui, sans-serif;
+  color: var(--body);
+  background: white;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, h4, p, figure, blockquote { margin: 0; }
+h1, h2, h3, h4 {
+  color: var(--ink);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.4rem, 5vw, 4rem); }
+h2 { font-size: clamp(1.75rem, 3vw, 2.4rem); }
+h3 { font-size: 1.35rem; }
+p { text-wrap: pretty; }
+button, summary { cursor: pointer; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; }
+a {
+  color: var(--link);
+  text-decoration: none;
+  text-underline-offset: .22em;
+  transition: color .18s, background .18s, transform .18s;
+}
+a:hover { color: var(--accent); }
+:focus-visible { outline: 3px solid #0971ce; outline-offset: 4px; }
+:target { scroll-margin-top: 2rem; }
+img { max-width: 100%; height: auto; }
+.icon { width: 1.2em; height: 1.2em; flex: none; vertical-align: -.22em; }
+.wrap { width: 86%; max-width: 1180px; margin-inline: auto; }
+.section { padding-block: clamp(3rem, 6vw, 5.5rem); }
+.skip { position: absolute; top: -10rem; padding: 1rem; background: white; z-index: 2; }
+.skip:focus { top: 0; left: 1rem; }
+
+.button, .source-link, .contribute-link, .text-link, .announcement {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6em;
+  font-weight: 800;
+}
+.button {
+  color: white;
+  background: var(--accent);
+  padding: 1em 1.42em;
+  line-height: 1.35;
+  border-radius: .85em;
+  box-shadow: 0 6px 16px -6px rgba(181, 14, 65, .35);
+}
+.button:hover { color: white; background: #bd0f3a; transform: translateY(-2px); }
+.button:active { transform: translateY(1px); }
+.text-link { margin-top: 1.65rem; }
+.text-link:hover, .source-link:hover { text-decoration: underline; }
+@media (max-width: 700px) {
+  .wrap { width: 89%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
